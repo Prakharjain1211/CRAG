@@ -1,0 +1,21 @@
+# Core LangChain and LangGraph
+langchain
+langgraph
+langchain-openai
+langchain-community
+langchain-chroma
+
+# Vector Database
+chromadb
+
+# Web Search
+tavily-python
+
+# Environment and API
+python-dotenv
+fastapi
+uvicorn
+
+#Document Processing
+pypdf
+tiktoken
